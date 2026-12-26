@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>No More YT translation</title>
+<link rel="stylesheet" href="popup.css">
+<script defer src="popup.js"></script>
+</head>
+<body>
+<header>
+  <img src="icons/48.png" width="36" height="36" alt="">
+  <h1>No More YT translation</h1>
+</header>
+<main>
+  <label>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5h16v3M12 5v14m-4 0h8"/></svg>
+    <span><strong>Original titles</strong><small>Show the creator’s wording</small></span>
+    <input type="checkbox" role="switch" id="titles" aria-label="Original titles" disabled>
+  </label>
+  <label>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>
+    <span><strong>Original audio</strong><small>Skip dubbed tracks on play</small></span>
+    <input type="checkbox" role="switch" id="audio" aria-label="Original audio" disabled>
+  </label>
+</main>
+<footer aria-live="polite"><i></i><span id="status">Checking this tab…</span></footer>
+</body>
+</html>
